@@ -15,6 +15,3 @@
    * [휴가신청하기]()   /vacation POST
    * [휴가신청하기/조회]() /vacation/{vacationIdx}  GET
    * [휴가취소하기]()   /vacation/{vacationIdx}/cancel DELETE
-------
-* 마이페이지
-   * [마이페이지]()   /mypage GET
