@@ -9,7 +9,7 @@
 ------
 * 게시판
    * [휴가신청리스트](https://github.com/syndersonLEE/make-request-vacation/wiki/%ED%9C%B4%EA%B0%80%EC%8B%A0%EC%B2%AD%EB%A6%AC%EC%8A%A4%ED%8A%B8)   /list GET
-   * [휴가상태보기]()   /list/{vacationIdx} GET
+   * [휴가상태보기](https://github.com/syndersonLEE/make-request-vacation/wiki/%ED%9C%B4%EA%B0%80%EC%83%81%ED%83%9C%EB%B3%B4%EA%B8%B0)   /list/{vacationIdx} GET
 ------
 * 휴가신청
    * [휴가신청하기]()   /vacation POST
